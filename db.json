@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "chandu",
+      "phone": "8431057433",
+      "email": "chandanchandu0430@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": 2,
+      "username": "john",
+      "phone": "9876543211",
+      "email": "john@example.com",
+      "password": "pass123"
+    }
+  ]
+}

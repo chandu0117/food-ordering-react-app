@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden; /* Prevent scrollbars */
+}
+.forgetForm{
+  position: absolute;
+  top: 30%;
+  left: 35%;
+  height: 250px;
+  width: 450px;
+  border-radius: 8px;
+  box-shadow: 0 0 3px 3px black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.forgetForm label
+{
+  font-size: 22px;
+  margin-bottom: 1em;
+}
+.forgetForm input[type="email"]{
+ width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: none;
+  background-color: rgba(4, 4, 4, 0.1);
+  color: rgb(0, 0, 0);
+  font-size: 12px;
+  outline: none;
+  transition: background 0.3s ease;
+}
+.forgetForm input[type="submit"]{
+ margin-top: 1.4em;
+ margin-left: 4em;
+ background: #044e62;
+ color: white;
+ padding: 10px;
+ font-weight: bold;
+ width: 180px;
+ border-radius: 10px;
+}
+.forgetForm input[type="submit"]:hover{
+  background-color: #0072ff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.HomeLogo{
+  margin-left: 1em;
+}
+.searching{
+  background-color: white;
+  position: absolute;
+  top: 4%;
+  left: 26%;
+  width: 500px;
+}
+.paymentLast{
+  position: absolute;
+  top: 36%;
+  left: 38%;
+  height: 200px;
+  width: 400px;
+  /* background-color: red; */
+}
+.paymentLast>h2{
+  font-size: 36px;
+  color: rgb(113, 171, 27);
+  margin-left: 1em;
+}
+.paymentLast>p{
+  margin-left: 5em;
+  margin-top: 1.2em;
+  font-size: 18px;
+}
+.pay>.upi,.cash{
+  background-color: rgba(94, 90, 90, 0.2);
+  padding: 20px;
+  margin: 13px;
+  border-radius: 16px;
+}
+.llpa{
+  font-size: 22px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.cash:hover{
+  background-color: yellow;
+  color: rgb(253, 4, 4);
+  font-weight: bolder;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.upi:hover{
+  background-color: yellow;
+  color: rgb(253, 4, 4);
+   font-weight: bolder;
+   cursor: pointer;
+  transition: background 0.3s ease;
+}
+.btn{
+  background-color: blue;
+  color: white;
+  font-weight: bolder;
+  height: 40px;
+  width: 280px;
+  border-radius: 15px;
+   cursor: pointer;
+  transition: background 0.3s ease;
+  margin-left: 5em;
+  margin-top: 2em;
+}
+.btn:hover{
+   background: #0072ff;
+  color: white;
+  font-weight: bolder;
+}

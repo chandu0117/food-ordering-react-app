@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "id": 31,
+      "name": "Samosa",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa-FJZCQCSOam0TGM8k6HL6yyUOaFo3vFzWQ&s",
+      "price": 15,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 32,
+      "name": "Veg Puff",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPCvm9lXjBMItlen3kZ5kkV3sjNu6LUKFbA&s",
+      "price": 20,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 33,
+      "name": "Masala Vada",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz6xsXvKU_I0T3DM7mQXxsD4V2W_QKJC9SUQ&s",
+      "price": 10,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 34,
+      "name": "Cutlet",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSntMSKT-87fyF3HCE1latHRXt9H0TXsaECPQ&s",
+      "price": 25,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 35,
+      "name": "Aloo Bonda",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3DEKMgTnBKfuWUddqPaBlic537kAONsceDQ&s",
+      "price": 15,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 36,
+      "name": "Paneer Roll",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi4jxNdIpQrR_u5pwemH0FAdHE4K-TFTUbWw&s",
+      "price": 40,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 37,
+      "name": "Spring Roll",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvhcQ5Xi3-d0cqKNI2GYBjjptbXlJ9pft_vg&s",
+      "price": 35,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 38,
+      "name": "French Fries",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThM1AVbV5XNkug8v6wwi2I2e3gMfY3aodYpA&s",
+      "price": 30,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 39,
+      "name": "Corn Chat",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3LCZuvJutz0uBq1AiShzzOcz5yiDx8j881w&s",
+      "price": 20,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 510,
+      "name": "Murukku",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmfoC7yJvRReVYQLJiwoOWEEkETy7LrdZ7nQ&s",
+      "price": 12,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 511,
+      "name": "Onion Pakoda",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6-V77LM9oU-WIEhRhB6wbIg2QAWZFT09qw&s",
+      "price": 18,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 512,
+      "name": "Cheese Balls",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgkzB3tUaOpIXOigxIdqgRJEHX0WMa0qj9Rw&s",
+      "price": 45,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 513,
+      "name": "Momos",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL87ZqLDD6HxFB7WmUpJ2gXoTY9OyHySGXbg&s",
+      "price": 50,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 514,
+      "name": "Bread Bajji",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShozpv1p-Qg48597dmlhDbi30XdfjmjHXy5g&s",
+      "price": 15,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 515,
+      "name": "Masala Papad",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQffHcaR6B6CXaTPXmTN15rmfX8LuHL8rY6Cg&s",
+      "price": 20,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 516,
+      "name": "Pani Puri",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBuiH_JcDlA7wC8tS5cEeOcRNi6bApF-vEBw&s",
+      "price": 25,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 517,
+      "name": "Pav Bhaji",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNnSBYfuhn7L1wF-er3SNFbA9WyAC3K4WwPA&s",
+      "price": 55,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 518,
+      "name": "Kachori",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNm1bBOS0xwu0UU5QKW8FKT8Jh-cpVSmqzQA&s",
+      "price": 20,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 519,
+      "name": "Chilli Potato",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSauJxegEIgW7RwtheD73gkso_3dCkjaaCPPw&s",
+      "price": 35,"loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 520,
+      "name": "Chana Chaat",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYT-RcL4KYEQbkWY9YoIJdqSYaHz3J7qs1iw&s",
+      "price": 25,"loc": "Free Delivery within 5km"
+    }
+  ]
+}

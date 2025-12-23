@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "3087",
+      "username": "Mohammed",
+      "phone": "7010575367",
+      "email": "akramsharieff06@gmail.com",
+      "password": "mohammed123"
+    },
+    {
+      "id": "059c",
+      "username": "Ikram",
+      "phone": "7891000098",
+      "email": "akram@gmail.com",
+      "password": "78945612"
+    },
+    {
+      "id": "deb3",
+      "username": "Girish",
+      "phone": "9638527410",
+      "email": "girish@gmail.com",
+      "password": "girish123"
+    },
+    {
+      "id": "f28b",
+      "username": "Kadhar",
+      "phone": "9842647022",
+      "email": "kadhar@gmail.com",
+      "password": "kadhar123"
+    },
+    {
+      "id": "6996",
+      "username": "Akram",
+      "phone": "7339411007",
+      "email": "akramsharieff06@gmail.com",
+      "password": "akram786"
+    },
+    {
+      "id": "8698",
+      "username": "Suhail",
+      "phone": "9876543210",
+      "email": "suhail@gmail.com",
+      "password": "suhail123"
+    },
+    {
+      "id": "59ae",
+      "username": "DarshanSir",
+      "phone": "9876543210",
+      "email": "darshar@gmail.com",
+      "password": "darshan123"
+    },
+    {
+      "id": "2bde",
+      "username": "Manju",
+      "phone": "9638527410",
+      "email": "manju@gmail.com",
+      "password": "manju123"
+    }
+  ]
+}

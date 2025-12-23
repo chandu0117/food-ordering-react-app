@@ -1,0 +1,26 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "name": "Vegetable Briyani",
+      "price": 120,
+      "oldPrice":179,
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwI-oDBN9Z9KPcSMAXSlqTIlvGC-imEyOw&s", "loc": " Free Delivery within 5km"
+      
+    },
+    {
+      "id": 102,
+      "name": "Chicken Tikka ",
+      "price": 249,
+      "oldPrice":329,
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLAzc5RkI8z8bX5025z16n9gvZlYCcVybYRA&s", "loc": "Free Delivery within 5km"
+    },
+    {
+      "id": 103,
+      "name": "Veg Fried Rice",
+      "price": 150,
+      "oldPrice":199,
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfOHr0HnBBsrM19Zl1HFBzE0xV9j7XUpnMuQ&s","loc": "Free Delivery within 5km"
+    }
+  ]
+}
