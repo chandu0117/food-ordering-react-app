@@ -1,13 +1,14 @@
 {
-  "name": "namamaneh",
+  "name": "food-ordering-react-app",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "server": "json-server db.json --port 5120",
+    "lint": "eslint ."
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -31,9 +32,6 @@
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.3.0",
     "vite": "^7.0.4"
-  },
-  "scripts": {
-    "server": "json-server db.json --port 5120",
-    "dev": "vite"
   }
 }
+
